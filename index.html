@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tamara Kalachova, QA Engineer</title>
+<meta name="description" content="CV of Tamara Kalachova, QA Engineer in Vilnius: functional and regression testing, REST API validation, SQL data checks, Python, pytest and Playwright automation.">
+<meta property="og:title" content="Tamara Kalachova, QA Engineer">
+<meta property="og:description" content="Functional and regression testing, REST API validation, SQL data checks and web test automation.">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#ffc915">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:400 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--yellow:#ffc915;--red:#d3161b;--black:#141210;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--white);color:var(--black);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2{font-weight:850;font-stretch:78%;line-height:.95;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5vw,60px)}
+h3{font-size:22px;line-height:1.2;font-weight:750}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+
+header{position:sticky;top:0;z-index:2;background:var(--yellow);padding:0 max(5vw,20px)}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:60px}
+header a{text-decoration:none;font-weight:650;display:inline-flex;align-items:center;min-height:44px}
+header a:hover{text-decoration:underline}
+nav{display:flex;gap:clamp(14px,2.4vw,32px)}
+
+.hero{background:var(--yellow);padding:0 max(5vw,20px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;min-height:min(680px,calc(100vh - 60px))}
+.hero .say{padding-block:32px 56px}
+h1{font-size:clamp(56px,8.6vw,124px);line-height:.86}
+h1 span{display:block}
+.role{font-size:clamp(20px,2.1vw,27px);line-height:1.25;font-weight:700;margin-top:26px}
+.place{margin-top:6px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;font-weight:700;text-decoration:none;background:var(--black);color:var(--white);border:2px solid var(--black)}
+.btn:hover{background:var(--red);border-color:var(--red)}
+.btn.line{background:none;color:var(--black)}
+.btn.line:hover{background:var(--black);color:var(--white);border-color:var(--black)}
+.hero svg{display:block;width:100%;height:auto;align-self:end;overflow:visible}
+
+.about{background:var(--black);color:var(--white)}
+.about .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,88px);align-items:center}
+.years b{display:block;font-size:clamp(130px,19vw,260px);line-height:.76;font-weight:900;font-stretch:70%;color:var(--yellow)}
+.years span{display:block;margin-top:24px;font-size:20px;line-height:1.35;font-weight:650;max-width:18em}
+.about h2{margin-bottom:22px}
+.about .txt p{font-size:clamp(18px,1.6vw,21px);max-width:34em}
+.about .txt p+p{margin-top:.9em}
+
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px clamp(24px,5vw,72px);padding-block:36px;border-top:3px solid var(--black)}
+.jobs{margin-top:36px}
+.job:last-child{padding-bottom:0}
+.job strong{display:block;font-size:clamp(28px,3vw,38px);line-height:1;font-weight:850;font-stretch:78%;margin-bottom:10px}
+.job small{display:block;font-size:16px;margin-top:8px}
+.job ul{padding-left:1.1em}
+.job li{max-width:64ch;padding-left:.3em}
+.job li+li{margin-top:9px}
+.job li::marker{color:var(--red)}
+
+.skills{background:var(--red);color:var(--white)}
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,56px);margin-top:40px}
+.kit div:first-child{grid-column:1/-1}
+.kit dt{font-size:22px;line-height:1.2;font-weight:750;padding-top:14px;border-top:3px solid var(--white)}
+.kit dd{margin-top:8px;font-size:18px}
+
+.edu{background:var(--yellow)}
+.edu .in{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:48px clamp(32px,6vw,88px)}
+.edu ul{list-style:none;padding:0;margin-top:32px}
+.edu li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:16px;padding-block:16px;border-top:2px solid var(--black)}
+.edu li b{display:block;font-size:20px;line-height:1.3}
+.edu .lang li{display:block}
+
+footer{background:var(--black);color:var(--white)}
+footer .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(28px,6vw,88px);align-items:start}
+footer ul{list-style:none;padding:0;font-size:clamp(18px,2vw,24px);font-weight:650}
+footer li a{display:inline-flex;align-items:center;min-height:46px;overflow-wrap:anywhere}
+footer a:hover{color:var(--yellow)}
+
+@media(max-width:820px){
+.hero .in{min-height:0}
+.about .in,.job,.edu .in,footer .in{grid-template-columns:minmax(0,1fr)}
+.kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+header .me{display:none}
+nav{width:100%;justify-content:space-between}
+.hero .in{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}
+.hero .say{padding-block:24px 20px}
+h1{font-size:clamp(58px,19.5vw,96px)}
+.hero svg{width:112%}
+.kit{grid-template-columns:minmax(0,1fr);gap:28px}
+.edu li{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.go,.hero svg{display:none}.hero .in{min-height:0}.band,.hero{padding:16px 0}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="me" href="#top">Tamara Kalachova</a>
+  <nav aria-label="Sections"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="in">
+  <div class="say">
+    <h1><span>Tamara</span> <span>Kalachova</span></h1>
+    <p class="role">QA Engineer, Quality Assurance Specialist</p>
+    <p class="place">Vilnius, Lithuania</p>
+    <div class="go"><a class="btn" href="Tamara_Kalachova_QA_CV.pdf" download>Download CV (PDF)</a><a class="btn line" href="mailto:lipskaya.tamara@gmail.com">Email me</a></div>
+  </div>
+  <svg viewBox="0 0 640 640" role="img" aria-label="A ladybird seen through a magnifying glass">
+    <defs>
+      <linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ee3327"/><stop offset="1" stop-color="#cf1219"/></linearGradient>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf2"/><stop offset="1" stop-color="#ffe78f"/></linearGradient>
+      <clipPath id="lens"><circle cx="290" cy="282" r="222"/></clipPath>
+      <clipPath id="shell"><ellipse cx="0" cy="28" rx="122" ry="134"/></clipPath>
+      <g id="bug">
+        <g fill="none" stroke="#141210" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-88-48-142-84-160-128M-112 26-176 24-206 54M-92 98-146 132-160 182M88-48 142-84 160-128M112 26 176 24 206 54M92 98 146 132 160 182"/>
+          <path d="M-26-158C-34-190-52-204-76-206M26-158C34-190 52-204 76-206" stroke-width="9"/>
+        </g>
+        <ellipse cy="-134" rx="50" ry="38" fill="#141210"/>
+        <path d="M-92-62C-90-122-50-142 0-142S90-122 92-62Z" fill="#141210"/>
+        <path d="M-80-76C-78-108-62-122-42-128-40-104-52-84-80-76ZM80-76C78-108 62-122 42-128 40-104 52-84 80-76Z" fill="#fff"/>
+        <ellipse cy="28" rx="122" ry="134" fill="url(#r)"/>
+        <g clip-path="url(#shell)">
+          <path d="M70-130C112-20 100 100-30 170H140V-130Z" fill="#a50c14"/>
+          <g fill="#141210"><circle cx="-62" cy="-28" r="25"/><circle cx="62" cy="-28" r="25"/><circle cx="-78" cy="52" r="23"/><circle cx="78" cy="52" r="23"/><circle cx="-42" cy="112" r="21"/><circle cx="42" cy="112" r="21"/><ellipse cy="-92" rx="30" ry="34"/></g>
+          <path d="M0-100V170" stroke="#141210" stroke-width="7"/>
+          <path d="M-100 0C-96-40-78-66-52-82" fill="none" stroke="#ff8f7d" stroke-width="9" stroke-linecap="round"/>
+        </g>
+      </g>
+    </defs>
+    <!-- shadow the glass casts on the ground -->
+    <g fill="none" stroke="#e5a800" stroke-linecap="round"><circle cx="312" cy="308" r="236" stroke-width="30"/><path d="M490 486 900 896" stroke-width="62"/></g>
+    <circle cx="290" cy="282" r="224" fill="url(#g)"/>
+    <g clip-path="url(#lens)">
+      <ellipse cx="318" cy="318" rx="136" ry="146" transform="rotate(28 318 318)" fill="#f0c33c"/>
+      <use href="#bug" transform="translate(290 282) rotate(28) scale(1.04)"/>
+      <path d="M96 236C112 160 164 108 236 90" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+    </g>
+    <circle cx="290" cy="282" r="234" fill="none" stroke="#141210" stroke-width="28"/>
+    <path d="M78 190A234 234 0 0 1 240 53" fill="none" stroke="#5a534b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M462 454 494 486" stroke="#141210" stroke-width="34"/>
+    <path d="M504 496 900 892" stroke="#141210" stroke-width="66" stroke-linecap="round"/>
+    <path d="M516 486 900 870" stroke="#d3161b" stroke-width="12" stroke-linecap="round"/>
+    <use href="#bug" transform="translate(574 92) rotate(-38) scale(.17)"/>
+    <use href="#bug" transform="translate(66 572) rotate(64) scale(.17)"/>
+  </svg>
+</div></section>
+
+<section class="band about"><div class="in">
+  <p class="years"><b>15</b><span>years as a Lead Accountant before moving into software testing</span></p>
+  <div class="txt"><h2>Professional profile</h2>
+    <p>QA Engineer with experience in functional and regression testing, REST API validation, SQL data checks and web test automation. Combines hands-on manual QA with Python, pytest and Playwright automation.</p>
+    <p>Strong understanding of financial processes, financial reporting, data accuracy and business logic. Uses AI-assisted tools to improve testing efficiency and troubleshooting.</p>
+  </div>
+</div></section>
+
+<section class="band" id="experience"><div class="in">
+  <h2>Professional experience</h2>
+  <div class="jobs">
+    <article class="job"><div><strong>Orion Innovation</strong><h3>Software Test Engineer</h3><small>January 2024 – Present</small><small>Vilnius, Lithuania</small></div>
+      <ul>
+        <li>Analyze requirements and user stories, design and maintain test cases and test plans, and prioritize critical business workflows using risk-based testing.</li>
+        <li>Perform manual functional, regression, integration and exploratory testing of web applications and complex business scenarios in the healthcare domain.</li>
+        <li>Identify, document and track defects in Jira, investigate issues with developers and verify fixes; maintain test documentation in TestRail.</li>
+        <li>Validate REST API responses, backend workflows and data consistency using SQL queries.</li>
+        <li>Develop and maintain Python/pytest automated tests for web UI and APIs using Playwright and Selenium; contribute to framework improvements and CI/CD integration.</li>
+        <li>Use Claude and GitHub Copilot to support test development, test data generation and debugging; use Elasticsearch and Grafana in daily QA work.</li>
+        <li>Analyze test results, prepare Allure reports and collaborate with developers and product teams to support release readiness.</li>
+      </ul></article>
+    <article class="job"><div><strong>EPAM</strong><h3>Junior Java Developer / QA Engineer</h3><small>February 2021 – May 2023</small><small>Vilnius, Lithuania</small></div>
+      <ul>
+        <li>Performed functional, regression, exploratory and API testing; designed test cases for complex business logic and system integrations.</li>
+        <li>Validated database records using SQL and investigated client-server interactions and production issues.</li>
+        <li>Developed unit and integration tests using Java, JUnit 5, TestNG and Mockito; integrated tests into Jenkins and TeamCity pipelines.</li>
+      </ul></article>
+    <article class="job"><div><strong>Freelance</strong><h3>Automation QA</h3><small>November 2020 – March 2021</small><small>Belarus</small></div>
+      <ul>
+        <li>Analyzed requirements and prepared test cases, checklists and bug reports.</li>
+        <li>Designed and implemented automated REST API tests and improved existing test scripts.</li>
+      </ul></article>
+    <article class="job"><div><strong>Earlier career</strong><h3>Lead Accountant</h3><small>15 years of experience</small></div>
+      <p>Professional background in accounting and financial processes, complementing current QA expertise in business logic and data validation.</p></article>
+  </div>
+</div></section>
+
+<section class="band skills" id="skills"><div class="in">
+  <h2>Skills and toolkit</h2>
+  <dl class="kit">
+    <div><dt>Functional QA</dt><dd>Test planning, test scenarios, regression, exploratory, integration, smoke and end-to-end testing</dd></div>
+    <div><dt>API and data</dt><dd>REST API, Postman, Swagger, Rest Assured, SQL, backend validation</dd></div>
+    <div><dt>Test automation</dt><dd>Playwright, pytest, Selenium WebDriver, JUnit 5, TestNG, Mockito, Allure</dd></div>
+    <div><dt>Programming languages</dt><dd>Python, Java, SQL, HTML, CSS</dd></div>
+    <div><dt>Delivery</dt><dd>Git, GitLab CI, Jenkins, TeamCity, Maven, Gradle</dd></div>
+    <div><dt>Quality and diagnostics</dt><dd>Jira, TestRail, Elasticsearch, Grafana, Charles Proxy, Browser DevTools</dd></div>
+    <div><dt>AI tools</dt><dd>Claude, GitHub Copilot, ChatGPT</dd></div>
+  </dl>
+</div></section>
+
+<section class="band edu" id="education"><div class="in">
+  <div><h2>Education and training</h2>
+    <ul>
+      <li><span>2020–2021</span><div><b>Java Developer Course</b>EPAM Lab, Lithuania</div></li>
+      <li><span>2019–2020</span><div><b>Software Test Automation Course</b>EPAM Lab, Belarus</div></li>
+      <li><span>2019–2020</span><div><b>Software Test Automation Course</b>IT Academy, Belarus</div></li>
+      <li><span>2002–2008</span><div><b>Degree in Economics</b>Vitebsk State Technological University</div></li>
+    </ul></div>
+  <div class="lang"><h2>Languages</h2>
+    <ul><li><b>English</b>B2 (Upper-Intermediate)</li><li><b>Russian</b>Native</li></ul></div>
+</div></section>
+</main>
+
+<footer class="band" id="contact"><div class="in">
+  <h2>Contact</h2>
+  <ul>
+    <li><a href="mailto:lipskaya.tamara@gmail.com">lipskaya.tamara@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/in/tamara-kalachova-369847164/" target="_blank" rel="noopener">linkedin.com/in/tamara-kalachova-369847164</a></li>
+    <li><a href="https://github.com/Lipskaya/" target="_blank" rel="noopener">github.com/Lipskaya</a></li>
+  </ul>
+</div></footer>
+</body>
+</html>
